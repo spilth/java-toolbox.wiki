@@ -2,7 +2,7 @@ I'm looking for a few people to help grow the content on [The Java Toolbox](http
 
 ## Responsibilities
 
-A content manager's responsibilities mainly include esing the [Java Toolbox Admin](http://www.java-toolbox.com/admin) to:
+A content manager's responsibilities mainly include using the [Java Toolbox Admin](http://www.java-toolbox.com/admin) to:
 
 - Add new Projects and associate them with Categories
 - Maintain an impartial stance on Java libraries
